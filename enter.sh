@@ -146,7 +146,7 @@ fi
 
 PROJECT_DIR="$(cd "$(dirname "$0")" && pwd)"
 PROJECT_NAME="$(basename "$PROJECT_DIR")"
-IMAGE_NAME="${PROJECT_NAME}-dev"
+IMAGE_NAME="$(echo ${PROJECT_NAME}-dev | tr '[:upper:]' '[:lower:]')"
 CONTAINER_NAME="$PROJECT_NAME"
 
 # --- Parse flags ---
